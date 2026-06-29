@@ -9,12 +9,12 @@
     
     <style>
         :root {
-            /* Paleta de Colores Original */
-            --primary: #9B2318;    /* Rojo Carmesí */
-            --secondary: #1C3B57;  /* Azul Marino */
-            --accent: #E05D26;     /* Naranja Fuego */
-            --text-main: #333333;  /* Gris Oscuro (Letras) */
-            --bg-default: #F9F8F6; /* Crema claro (Fondo inicial) */
+            /* Paleta de Colores */
+            --primary: #9B2318;
+            --secondary: #1C3B57;
+            --accent: #E05D26;
+            --text-main: #333333;
+            --bg-default: #F9F8F6;
         }
 
         body {
@@ -23,7 +23,7 @@
             color: var(--text-main);
             margin: 0;
             padding: 0;
-            transition: background-color 0.6s ease; /* Transición suave de fondo */
+            transition: background-color 0.6s ease;
         }
 
         h1, h2, h3 { 
@@ -42,7 +42,6 @@
         .header h1 { margin: 0; font-size: 2.8rem; letter-spacing: 2px; }
         .header p { margin: 5px 0 0 0; font-size: 1rem; font-style: italic; }
 
-        /* Botón de Idiomas */
         .lang-btn {
             position: absolute;
             top: 15px;
@@ -69,11 +68,11 @@
             top: 0;
             z-index: 100;
             box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            -ms-overflow-style: none;  /* Ocultar barra de scroll en IE y Edge */
-            scrollbar-width: none;  /* Ocultar barra en Firefox */
+            -ms-overflow-style: none;
+            scrollbar-width: none;
         }
         .tabs-nav::-webkit-scrollbar {
-            display: none; /* Ocultar barra de scroll en Chrome/Safari */
+            display: none;
         }
 
         .tab-button {
@@ -113,12 +112,53 @@
             to { opacity: 1; transform: translateY(0); }
         }
 
+        /* --- ESTILOS PARA IMÁGENES Y GALERÍAS --- */
+        .hero-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-bottom: 25px;
+            margin-top: 15px;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Estilo temporal para los espacios de imágenes */
+        .placeholder {
+            background-color: #e0e0e0;
+            border: 2px dashed #999;
+            color: #666;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            text-align: center;
+            font-size: 0.9rem;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
         /* Estilos de los Platillos */
         .category-title {
             color: var(--secondary);
             border-bottom: 3px solid var(--accent);
             padding-bottom: 5px;
-            margin-top: 20px;
+            margin-top: 10px;
             font-size: 1.8rem;
         }
 
@@ -154,18 +194,21 @@
         <p data-es="Mariscos, Antojitos a la carta y Menú del día" data-en="Seafood, Mexican Cravings & Daily Menu">Mariscos, Antojitos a la carta y Menú del día</p>
     </header>
 
-    <!-- BARRA DE NAVEGACIÓN (TABS) -->
     <nav class="tabs-nav">
-        <!-- Pasamos el color de fondo como tercer parámetro: Crema, Rojo claro, Azul claro, Naranja claro, Gris claro -->
         <button class="tab-button active" onclick="openTab(event, 'tab-comenzar', '#F9F8F6')" data-es="Comenzar" data-en="Starters">Comenzar</button>
         <button class="tab-button" onclick="openTab(event, 'tab-desayunos', '#FDECEB')" data-es="Desayunos" data-en="Breakfast">Desayunos</button>
         <button class="tab-button" onclick="openTab(event, 'tab-antojitos', '#E8F0F8')" data-es="Antojitos" data-en="Cravings">Antojitos</button>
+        <button class="tab-button" onclick="openTab(event, 'tab-tacos', '#FDF2D5')" data-es="Tacos" data-en="Tacos">Tacos</button>
         <button class="tab-button" onclick="openTab(event, 'tab-cortes', '#FBEBE4')" data-es="Cortes y Mariscos" data-en="Steaks & Seafood">Cortes y Mariscos</button>
         <button class="tab-button" onclick="openTab(event, 'tab-postres', '#F0F0F0')" data-es="Postres y Bebidas" data-en="Desserts & Drinks">Postres y Bebidas</button>
     </nav>
 
     <!-- PESTAÑA 1: PARA COMENZAR -->
     <div id="tab-comenzar" class="tab-content active">
+        
+        <!-- IMAGEN PRINCIPAL / PORTADA -->
+        <img src="IMG/imgportada1.png" alt="Portada Don Kraken" class="hero-image placeholder">
+
         <h2 class="category-title" data-es="PARA COMENZAR" data-en="STARTERS">PARA COMENZAR</h2>
         <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Pan Francés" data-en="French Toast">Pan Francés</h3><p class="item-desc" data-es="Servido con plátano y aderezado con maple y frutos secos" data-en="Served with banana, maple syrup and nuts">Servido con plátano y aderezado con maple y frutos secos</p></div><div class="item-price">$105.00</div></div>
         <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Hot Cakes Sencillos" data-en="Classic Pancakes">Hot Cakes Sencillos</h3><p class="item-desc" data-es="3 panqueques servidos con maple" data-en="3 pancakes served with maple syrup">3 panqueques servidos con maple</p></div><div class="item-price">$95.00</div></div>
@@ -176,6 +219,14 @@
 
     <!-- PESTAÑA 2: DESAYUNOS -->
     <div id="tab-desayunos" class="tab-content">
+        
+        <!-- GALERÍA DE IMÁGENES DESAYUNOS (3 FOTOS) -->
+        <div class="image-gallery">
+            <img src="IMG/foto1.jpeg" alt="Desayuno 1" class="gallery-img placeholder">
+            <img src="IMG/foto2.jpeg" alt="Desayuno 2" class="gallery-img placeholder">
+            <img src="IMG/foto3.jpeg" alt="Desayuno 3" class="gallery-img placeholder">
+        </div>
+
         <h2 class="category-title" data-es="DESAYUNOS Y HUEVOS" data-en="BREAKFAST & EGGS">DESAYUNOS Y HUEVOS</h2>
         <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Aporreados" data-en="Aporreados (Jerky & Eggs)">Aporreados</h3><p class="item-desc" data-es="Huevos revueltos con cecina sobre frijoles y quesadillas" data-en="Scrambled eggs with beef jerky over beans and quesadillas">Huevos revueltos con cecina sobre frijoles y quesadillas</p></div><div class="item-price">$195.00</div></div>
         <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="La Combinación de la Casa" data-en="House Combination">La Combinación de la Casa</h3><p class="item-desc" data-es="Huevos divorciados con chilaquiles y frijoles" data-en="Divorciados eggs with chilaquiles and beans">Huevos divorciados con chilaquiles y frijoles</p></div><div class="item-price">$195.00</div></div>
@@ -191,6 +242,13 @@
 
     <!-- PESTAÑA 3: ANTOJITOS -->
     <div id="tab-antojitos" class="tab-content">
+
+        <!-- GALERÍA DE IMÁGENES ANTOJITOS (2 FOTOS) -->
+        <div class="image-gallery">
+            <img src="IMG/foto4.jpeg" alt="Antojitos 1" class="gallery-img placeholder">
+            <img src="IMG/foto6.jpeg" alt="Antojitos 2" class="gallery-img placeholder">
+        </div>
+
         <h2 class="category-title" data-es="ENCHILADAS Y DORADITOS" data-en="ENCHILADAS & MORE">ENCHILADAS Y DORADITOS</h2>
         <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Club Sandwich" data-en="Club Sandwich">Club Sandwich</h3><p class="item-desc" data-es="Con papas a la francesa" data-en="Served with french fries">Con papas a la francesa</p></div><div class="item-price">$140.00</div></div>
         <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Enchiladas Clásicas" data-en="Classic Enchiladas">Enchiladas Clásicas</h3><p class="item-desc" data-es="Pollo en salsa verde o roja" data-en="Chicken in green or red sauce">Pollo en salsa verde o roja</p></div><div class="item-price">$95.00</div></div>
@@ -204,6 +262,13 @@
 
     <!-- PESTAÑA 4: CORTES Y MARISCOS -->
     <div id="tab-cortes" class="tab-content">
+        
+        <!-- GALERÍA DE IMÁGENES CORTES (2 FOTOS) -->
+        <div class="image-gallery">
+            <img src="IMG/foto8.jpeg" alt="Cortes 1" class="gallery-img placeholder">
+            <img src="IMG/foto9.jpeg" alt="Cortes 2" class="gallery-img placeholder">
+        </div>
+
         <h2 class="category-title" data-es="ESPECIALIDADES EN CORTES" data-en="STEAK SPECIALTIES">ESPECIALIDADES EN CORTES</h2>
         <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Rib Eye / New York" data-en="Rib Eye / New York">Rib Eye / New York</h3><p class="item-desc" data-es="Con guacamole, cebollitas y nopales" data-en="With guacamole, spring onions, and cactus">Con guacamole, cebollitas y nopales</p></div><div class="item-price">$295.00</div></div>
         <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Tampiqueña" data-en="Tampiqueña Steak">Tampiqueña</h3><p class="item-desc" data-es="Con chile poblano, cebolla y tlacoyos" data-en="With poblano pepper, onion, and tlacoyos">Con chile poblano, cebolla y tlacoyos</p></div><div class="item-price">$240.00</div></div>
@@ -220,6 +285,14 @@
 
     <!-- PESTAÑA 5: POSTRES Y BEBIDAS -->
     <div id="tab-postres" class="tab-content">
+
+        <!-- GALERÍA DE IMÁGENES POSTRES/BEBIDAS (3 FOTOS) -->
+        <div class="image-gallery">
+            <img src="IMG/foto7.jpeg" alt="Bebidas 1" class="gallery-img placeholder">
+            <img src="IMG/postre.png" alt="Postres 1" class="gallery-img placeholder">
+            <img src="IMG/aguas.png" alt="Postres 2" class="gallery-img placeholder">
+        </div>
+
         <h2 class="category-title" data-es="POSTRES" data-en="DESSERTS">POSTRES</h2>
         <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Crepas con Helado" data-en="Crepes with Ice Cream">Crepas con Helado</h3></div><div class="item-price">$90.00</div></div>
         <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Helado Tempura" data-en="Tempura Ice Cream">Helado Tempura</h3></div><div class="item-price">$80.00</div></div>
@@ -231,6 +304,29 @@
         <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Naranjada / Limonada (Jarra)" data-en="Orangeade / Lemonade (Pitcher)">Naranjada / Limonada (Jarra)</h3></div><div class="item-price">$150.00</div></div>
     </div>
 
+    <div id="tab-tacos" class="tab-content">
+        
+
+        <h2 class="category-title" data-es="TACOS" data-en="TACOS">TACOS</h2>
+        
+        <div class="menu-item">
+            <div class="item-details">
+                <h3 class="item-title" data-es="Tacos (Orden individual)" data-en="Tacos (Individual)">Tacos (Orden individual)</h3>
+                <p class="item-desc" data-es="A elegir: Cecina, Bistec, Chorizo, Pollo o Campechano" data-en="Choice of: Cecina, Steak, Chorizo, Chicken or Campechano (Mixed)">A elegir: Cecina, Bistec, Chorizo, Pollo o Campechano</p>
+            </div>
+            <div class="item-price">$35.00</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-details">
+                <h3 class="item-title" data-es="Chiles Toreados" data-en="Blistered Jalapeños (Chiles Toreados)">Chiles Toreados</h3>
+                <p class="item-desc" data-es="Porción de chiles toreados" data-en="Portion of blistered jalapeños with onions">Porción de chiles toreados</p>
+            </div>
+            <div class="item-price">$60.00</div>
+        </div>
+        
+    </div>
+
     <footer class="footer">
         <h3 data-es="¡ETIQUÉTANOS EN TUS FOTOS!" data-en="TAG US IN YOUR PHOTOS!">¡ETIQUÉTANOS EN TUS FOTOS!</h3>
         <p>@KRAKENSANTUARIOS11</p>
@@ -240,40 +336,27 @@
 
     <!-- LÓGICA DE JAVASCRIPT -->
     <script>
-        // 1. Lógica para cambiar de pestaña y color de fondo
         function openTab(evt, tabName, bgColor) {
-            // Ocultar todo el contenido de las pestañas
             var tabcontent = document.getElementsByClassName("tab-content");
             for (var i = 0; i < tabcontent.length; i++) {
                 tabcontent[i].style.display = "none";
                 tabcontent[i].classList.remove("active");
             }
-
-            // Quitar la clase "active" de todos los botones de las pestañas
             var tablinks = document.getElementsByClassName("tab-button");
             for (var i = 0; i < tablinks.length; i++) {
                 tablinks[i].classList.remove("active");
             }
-
-            // Mostrar la pestaña actual y añadir la clase "active" al botón
             document.getElementById(tabName).style.display = "block";
             document.getElementById(tabName).classList.add("active");
             evt.currentTarget.classList.add("active");
-
-            // Cambiar el color de fondo de la página
             document.body.style.backgroundColor = bgColor;
-            
-            // Hacer scroll hacia arriba suavemente si el usuario bajó mucho
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
-        // 2. Lógica para cambiar el idioma (Español / Inglés)
         let currentLang = 'es'; 
-
         function toggleLanguage() {
             currentLang = currentLang === 'es' ? 'en' : 'es';
             document.getElementById('langBtn').innerText = currentLang === 'es' ? 'English' : 'Español';
-
             const elements = document.querySelectorAll('[data-es]');
             elements.forEach(el => {
                 el.innerText = el.getAttribute(`data-${currentLang}`);
