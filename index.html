@@ -138,7 +138,6 @@
             box-shadow: 0 2px 5px rgba(0,0,0,0.1);
         }
 
-        /* Estilo temporal para los espacios de imágenes */
         .placeholder {
             background-color: #e0e0e0;
             border: 2px dashed #999;
@@ -158,7 +157,7 @@
             color: var(--secondary);
             border-bottom: 3px solid var(--accent);
             padding-bottom: 5px;
-            margin-top: 10px;
+            margin-top: 30px;
             font-size: 1.8rem;
         }
 
@@ -174,7 +173,7 @@
         .item-details { max-width: 75%; }
         .item-title { margin: 0; font-size: 1.2rem; color: var(--primary); }
         .item-desc { margin: 5px 0 0 0; font-size: 0.9rem; color: #444; line-height: 1.4; }
-        .item-price { font-weight: bold; color: var(--secondary); font-size: 1.1rem; font-family: 'Oswald', sans-serif; }
+        .item-price { font-weight: bold; color: var(--secondary); font-size: 1.1rem; font-family: 'Oswald', sans-serif; white-space: nowrap; margin-left: 10px;}
 
         /* Pie de página */
         .footer {
@@ -199,113 +198,137 @@
         <button class="tab-button" onclick="openTab(event, 'tab-desayunos', '#FDECEB')" data-es="Desayunos" data-en="Breakfast">Desayunos</button>
         <button class="tab-button" onclick="openTab(event, 'tab-antojitos', '#E8F0F8')" data-es="Antojitos" data-en="Cravings">Antojitos</button>
         <button class="tab-button" onclick="openTab(event, 'tab-tacos', '#FDF2D5')" data-es="Tacos" data-en="Tacos">Tacos</button>
+        <button class="tab-button" onclick="openTab(event, 'tab-comidas', '#E9F5E9')" data-es="Comidas" data-en="Meals">Comidas</button>
         <button class="tab-button" onclick="openTab(event, 'tab-cortes', '#FBEBE4')" data-es="Cortes y Mariscos" data-en="Steaks & Seafood">Cortes y Mariscos</button>
-        <button class="tab-button" onclick="openTab(event, 'tab-postres', '#F0F0F0')" data-es="Postres y Bebidas" data-en="Desserts & Drinks">Postres y Bebidas</button>
+        <button class="tab-button" onclick="openTab(event, 'tab-postres', '#F0F0F0')" data-es="Bebidas y Postres" data-en="Drinks & Desserts">Bebidas y Postres</button>
     </nav>
 
     <!-- PESTAÑA 1: PARA COMENZAR -->
     <div id="tab-comenzar" class="tab-content active">
-        
-        <!-- IMAGEN PRINCIPAL / PORTADA -->
-        <img src="IMG/imgportada1.png" alt="Portada Don Kraken" class="hero-image placeholder">
+        <img src="IMG/imgportada1.png" alt="Portada" class="hero-image placeholder">
 
         <h2 class="category-title" data-es="PARA COMENZAR" data-en="STARTERS">PARA COMENZAR</h2>
         <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Pan Francés" data-en="French Toast">Pan Francés</h3><p class="item-desc" data-es="Servido con plátano y aderezado con maple y frutos secos" data-en="Served with banana, maple syrup and nuts">Servido con plátano y aderezado con maple y frutos secos</p></div><div class="item-price">$105.00</div></div>
         <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Hot Cakes Sencillos" data-en="Classic Pancakes">Hot Cakes Sencillos</h3><p class="item-desc" data-es="3 panqueques servidos con maple" data-en="3 pancakes served with maple syrup">3 panqueques servidos con maple</p></div><div class="item-price">$95.00</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Hot Cakes Especiales" data-en="Special Pancakes">Hot Cakes Especiales</h3><p class="item-desc" data-es="Acompañamiento a elegir: Huevo, Tocino o Helado" data-en="Choice of side: Egg, Bacon, or Ice Cream">Acompañamiento a elegir: Huevo, Tocino o Helado</p></div><div class="item-price">$110.00</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Bisquets Preparados" data-en="Prepared Biscuits">Bisquets Preparados</h3><p class="item-desc" data-es="Calientitos con mantequilla, mermelada o cajeta" data-en="Warm with butter, jam or caramel">Calientitos con mantequilla, mermelada o cajeta</p></div><div class="item-price">$45.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Hot Cakes Especiales" data-en="Special Pancakes">Hot Cakes Especiales</h3><p class="item-desc" data-es="Con acompañamiento a elegir: Huevo, Tocino o Helado" data-en="Choice of side: Egg, Bacon, or Ice Cream">Con acompañamiento a elegir: Huevo, Tocino o Helado</p></div><div class="item-price">+$10.00 extra</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Bisquets Preparados" data-en="Prepared Biscuits">Bisquets Preparados</h3><p class="item-desc" data-es="Calientitos con mantequilla, con mermelada o cajeta" data-en="Warm with butter, jam or caramel">Calientitos con mantequilla, con mermelada o cajeta</p></div><div class="item-price">$45.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Pan Dulce" data-en="Sweet Bread">Pan Dulce</h3></div><div class="item-price">$30.00</div></div>
         <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Coctel de Frutas" data-en="Fruit Cocktail">Coctel de Frutas</h3></div><div class="item-price">$95.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Licuados" data-en="Smoothies (Licuados)">Licuados</h3><p class="item-desc" data-es="Fresa, Plátano o Manzana" data-en="Strawberry, Banana, or Apple">Fresa, Plátano o Manzana</p></div><div class="item-price">$65.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Malteadas" data-en="Milkshakes">Malteadas</h3><p class="item-desc" data-es="Fresa, Vainilla o Chocolate" data-en="Strawberry, Vanilla, or Chocolate">Fresa, Vainilla o Chocolate</p></div><div class="item-price">$75.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Vaso de Jugo de Naranja Alto" data-en="Tall Orange Juice">Vaso de Jugo de Naranja Alto</h3></div><div class="item-price">$55.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Vaso de Jugo Verde" data-en="Green Juice">Vaso de Jugo Verde</h3></div><div class="item-price">$65.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Jarra de Jugo de Naranja" data-en="Pitcher of Orange Juice">Jarra de Jugo de Naranja</h3></div><div class="item-price">$210.00</div></div>
     </div>
 
     <!-- PESTAÑA 2: DESAYUNOS -->
     <div id="tab-desayunos" class="tab-content">
-        
-        <!-- GALERÍA DE IMÁGENES DESAYUNOS (3 FOTOS) -->
         <div class="image-gallery">
-            <img src="IMG/foto1.jpeg" alt="Desayuno 1" class="gallery-img placeholder">
-            <img src="IMG/foto2.jpeg" alt="Desayuno 2" class="gallery-img placeholder">
-            <img src="IMG/foto3.jpeg" alt="Desayuno 3" class="gallery-img placeholder">
+            <img src="IMG/foto1.jpeg" alt="Galeria" class="gallery-img placeholder">
+            <img src="IMG/foto2.jpeg" alt="Galeria" class="gallery-img placeholder">
         </div>
 
-        <h2 class="category-title" data-es="DESAYUNOS Y HUEVOS" data-en="BREAKFAST & EGGS">DESAYUNOS Y HUEVOS</h2>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Aporreados" data-en="Aporreados (Jerky & Eggs)">Aporreados</h3><p class="item-desc" data-es="Huevos revueltos con cecina sobre frijoles y quesadillas" data-en="Scrambled eggs with beef jerky over beans and quesadillas">Huevos revueltos con cecina sobre frijoles y quesadillas</p></div><div class="item-price">$195.00</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="La Combinación de la Casa" data-en="House Combination">La Combinación de la Casa</h3><p class="item-desc" data-es="Huevos divorciados con chilaquiles y frijoles" data-en="Divorciados eggs with chilaquiles and beans">Huevos divorciados con chilaquiles y frijoles</p></div><div class="item-price">$195.00</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Desayuno Sonorense" data-en="Sonoran Breakfast">Desayuno Sonorense</h3><p class="item-desc" data-es="Chilaquiles con frijoles y tiras de arrachera" data-en="Chilaquiles with beans and skirt steak strips">Chilaquiles con frijoles y tiras de arrachera</p></div><div class="item-price">$195.00</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Huevos Motuleños" data-en="Motuleño Eggs">Huevos Motuleños</h3><p class="item-desc" data-es="Estrellados sobre tortilla con jamón, salsa roja y plátano" data-en="Fried eggs on tortilla with ham, red sauce, and plantain">Estrellados sobre tortilla con jamón, salsa roja y plátano</p></div><div class="item-price">$120.00</div></div>
-        
+        <h2 class="category-title" data-es="COMBINADOS" data-en="BREAKFAST COMBOS">COMBINADOS</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Aporreados" data-en="Aporreados">Aporreados</h3><p class="item-desc" data-es="Huevos revueltos con tiras de cecina sobre una cama de frijoles enteros acompañados de 3 quesadillas de maíz con queso Oaxaca" data-en="Scrambled eggs with beef jerky strips over whole beans, with 3 corn quesadillas">Huevos revueltos con tiras de cecina sobre una cama de frijoles enteros acompañados de 3 quesadillas de maíz con queso Oaxaca</p></div><div class="item-price">$195.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Artesanal" data-en="Artisanal">Artesanal</h3><p class="item-desc" data-es="Sopecitos de chorizo, acompañados con huevos a la mexicana" data-en="Chorizo sopes served with Mexican style eggs">Sopecitos de chorizo, acompañados con huevos a la mexicana</p></div><div class="item-price">$135.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="La Combinación de la Casa" data-en="House Combination">La Combinación de la Casa</h3><p class="item-desc" data-es="Huevos divorciados bañados con salsa verde y roja; acompañados de chilaquiles con queso crema y frijoles" data-en="Divorciados eggs with green and red sauce, accompanied by chilaquiles and beans">Huevos divorciados bañados con salsa verde y roja; acompañados de chilaquiles con queso crema y frijoles</p></div><div class="item-price">$195.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Desayuno Sonorense" data-en="Sonoran Breakfast">Desayuno Sonorense</h3><p class="item-desc" data-es="Chilaquiles verdes o rojos acompañados de frijoles refritos con tiras de arrachera" data-en="Green or red chilaquiles with beans and skirt steak strips">Chilaquiles verdes o rojos acompañados de frijoles refritos con tiras de arrachera</p></div><div class="item-price">$195.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Toluqueñas" data-en="Toluqueñas">Toluqueñas</h3><p class="item-desc" data-es="Enfrijoladas con chorizo y queso fresco servidas con crema" data-en="Bean-drenched tortillas with chorizo, fresh cheese and cream">Enfrijoladas con chorizo y queso fresco servidas con crema</p></div><div class="item-price">$135.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Del Campo" data-en="Del Campo">Del Campo</h3><p class="item-desc" data-es="Enchiladas rojas con crema, lechuga y queso; servida con carne asada" data-en="Red enchiladas with cream, lettuce, cheese; served with grilled steak">Enchiladas rojas con crema, lechuga y queso; servida con carne asada</p></div><div class="item-price">$160.00</div></div>
+
+        <h2 class="category-title" data-es="HUEVOS" data-en="EGGS">HUEVOS</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Especiales de la Casa" data-en="House Specials">Especiales de la Casa</h3><p class="item-desc" data-es="Revueltos en salsa de guajillo con champiñones, nopal y queso panela" data-en="Scrambled in guajillo sauce with mushrooms, cactus, and panela cheese">Revueltos en salsa de guajillo con champiñones, nopal y queso panela</p></div><div class="item-price">$135.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Fritos Suizos" data-en="Swiss Fried Eggs">Fritos Suizos</h3><p class="item-desc" data-es="Fritos sobre dos tortillas con jamón bañados en salsa cremosa verde y gratinados" data-en="Fried on tortillas with ham, covered in creamy green sauce and melted cheese">Fritos sobre dos tortillas con jamón bañados en salsa cremosa verde y gratinados</p></div><div class="item-price">$135.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Norteños" data-en="Norteño Eggs">Norteños</h3><p class="item-desc" data-es="Revueltos con MACHACA (carne seca)" data-en="Scrambled with dried beef (Machaca)">Revueltos con MACHACA (carne seca)</p></div><div class="item-price">$150.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Montados" data-en="Montados">Montados</h3><p class="item-desc" data-es="Fritos sobre una sincronizada de tortilla de maiz bañados en salsa verde" data-en="Fried over a corn tortilla quesadilla with ham, covered in green sauce">Fritos sobre una sincronizada de tortilla de maiz bañados en salsa verde</p></div><div class="item-price">$110.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Revueltos al Gusto" data-en="Scrambled to Taste">Revueltos al Gusto</h3><p class="item-desc" data-es="Con opción a Jamón, Chorizo o Tocino" data-en="Choice of Ham, Chorizo, or Bacon">Con opción a Jamón, Chorizo o Tocino</p></div><div class="item-price">$105.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Motuleños" data-en="Motuleños">Motuleños</h3><p class="item-desc" data-es="Estrellados sobre dos tortillas de maiz con jamón bañados en salsa roja con chicharos acompañados de plátano" data-en="Fried eggs on tortillas with ham, red sauce, peas and plantains">Estrellados sobre dos tortillas de maiz con jamón bañados en salsa roja con chicharos acompañados de plátano</p></div><div class="item-price">$120.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="A la Mexicana" data-en="Mexican Style">A la Mexicana</h3><p class="item-desc" data-es="Revueltos con jitomate, cebolla y chiles serrano picados" data-en="Scrambled with tomatoes, onions, and serrano peppers">Revueltos con jitomate, cebolla y chiles serrano picados</p></div><div class="item-price">$95.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Tirados" data-en="Tirados">Tirados</h3><p class="item-desc" data-es="Revueltos con frijoles y guarnición de chilaquiles" data-en="Scrambled with beans, served with a side of chilaquiles">Revueltos con frijoles y guarnición de chilaquiles</p></div><div class="item-price">$135.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Albañiles" data-en="Albañiles">Albañiles</h3><p class="item-desc" data-es="Revueltos en salsa ranchera con tortillas fritas y queso fresco" data-en="Scrambled in ranchera sauce with fried tortillas and fresh cheese">Revueltos en salsa ranchera con tortillas fritas y queso fresco</p></div><div class="item-price">$135.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Rancheros" data-en="Rancheros">Rancheros</h3><p class="item-desc" data-es="Fritos sobre tortillas dorada con frijoles, bañados en salsa roja" data-en="Fried over crispy tortillas with beans and red sauce">Fritos sobre tortillas dorada con frijoles, bañados en salsa roja</p></div><div class="item-price">$115.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Veracruzanos" data-en="Veracruzanos">Veracruzanos</h3><p class="item-desc" data-es="Huevos estrellados sobre una base de tortilla de maiz, bañados en frijoles y coronados con chorizo y chile verde" data-en="Fried eggs on a tortilla base, covered in beans, topped with chorizo and green pepper">Huevos estrellados sobre una base de tortilla de maiz, bañados en frijoles y coronados con chorizo y chile verde</p></div><div class="item-price">$135.00</div></div>
+
+        <h2 class="category-title" data-es="OMELETES" data-en="OMELETS">OMELETES</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="De Jamón" data-en="Ham">De Jamón</h3></div><div class="item-price">$105.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Con Chorizo" data-en="Chorizo">Con Chorizo</h3></div><div class="item-price">$105.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Con Panela o Oaxaca" data-en="Panela or Oaxaca Cheese">Con Panela o Oaxaca</h3></div><div class="item-price">$115.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="De Champiñones" data-en="Mushrooms">De Champiñones</h3></div><div class="item-price">$115.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Combinado" data-en="Combo">Combinado</h3><p class="item-desc" data-es="Champiñón, jamón y queso" data-en="Mushroom, ham, and cheese">Champiñón, jamón y queso</p></div><div class="item-price">$150.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Con solo claras (Extra)" data-en="Egg whites only (Extra)">Con solo claras (Extra)</h3></div><div class="item-price">+$20.00</div></div>
+
         <h2 class="category-title" data-es="CHILAQUILES" data-en="CHILAQUILES">CHILAQUILES</h2>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Sencillos" data-en="Plain">Sencillos</h3></div><div class="item-price">$80.00</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Con Huevo / Pollo" data-en="With Eggs / Chicken">Con Huevo / Pollo</h3></div><div class="item-price">$115 - $120</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Con Milanesa o Asada" data-en="With Breaded/Grilled Meat">Con Milanesa o Asada</h3></div><div class="item-price">$125 - $135</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Con Arrachera o Cecina" data-en="With Skirt Steak or Cecina">Con Arrachera o Cecina</h3></div><div class="item-price">$160 - $195</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Sencillos" data-en="Plain">Sencillos</h3><p class="item-desc" data-es="Verdes o rojos preparados solamente con queso y crema" data-en="Green or red with cheese and cream only">Verdes o rojos preparados solamente con queso y crema</p></div><div class="item-price">$80.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Con Huevo" data-en="With Eggs">Con Huevo</h3><p class="item-desc" data-es="Verdes o rojos acompañados de 2 huevos estrellados" data-en="Green or red with 2 fried eggs">Verdes o rojos acompañados de 2 huevos estrellados</p></div><div class="item-price">$115.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Con Pollo" data-en="With Chicken">Con Pollo</h3><p class="item-desc" data-es="Verdes o rojos acompañados de pollo desmenuzado" data-en="Green or red with shredded chicken">Verdes o rojos acompañados de pollo desmenuzado</p></div><div class="item-price">$120.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Con Milanesa de Pollo" data-en="With Breaded Chicken">Con Milanesa de Pollo</h3><p class="item-desc" data-es="Verdes o rojos acompañados de milanesa de pollo" data-en="Green or red with breaded chicken breast">Verdes o rojos acompañados de milanesa de pollo</p></div><div class="item-price">$125.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Con Milanesa de Res" data-en="With Breaded Beef">Con Milanesa de Res</h3><p class="item-desc" data-es="Verdes o rojos acompañados de milanesa de res" data-en="Green or red with breaded beef steak">Verdes o rojos acompañados de milanesa de res</p></div><div class="item-price">$135.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Con Carne Asada" data-en="With Grilled Steak">Con Carne Asada</h3><p class="item-desc" data-es="Verdes o rojos acompañados de bistec de res" data-en="Green or red with grilled beef steak">Verdes o rojos acompañados de bistec de res</p></div><div class="item-price">$130.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Con Arrachera" data-en="With Skirt Steak">Con Arrachera</h3><p class="item-desc" data-es="Verdes o rojos acompañados de arrachera" data-en="Green or red with skirt steak">Verdes o rojos acompañados de arrachera</p></div><div class="item-price">$195.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Con Cecina" data-en="With Cecina">Con Cecina</h3><p class="item-desc" data-es="Verdes o rojos acompañados de cecina natural o enchilada" data-en="Green or red with plain or spicy beef jerky (cecina)">Verdes o rojos acompañados de cecina natural o enchilada</p></div><div class="item-price">$160.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Con Barbacoa" data-en="With Lamb Barbacoa">Con Barbacoa</h3><p class="item-desc" data-es="(Viernes, sábados y domingos) Verdes o rojos acompañados de barbacoa de borrego" data-en="(Weekends only) Green or red with lamb barbacoa"> (Viernes, sábados y domingos) Verdes o rojos acompañados de barbacoa de borrego</p></div><div class="item-price">$160.00</div></div>
     </div>
 
     <!-- PESTAÑA 3: ANTOJITOS -->
     <div id="tab-antojitos" class="tab-content">
-
-        <!-- GALERÍA DE IMÁGENES ANTOJITOS (2 FOTOS) -->
         <div class="image-gallery">
-            <img src="IMG/foto4.jpeg" alt="Antojitos 1" class="gallery-img placeholder">
-            <img src="IMG/foto6.jpeg" alt="Antojitos 2" class="gallery-img placeholder">
+            <img src="IMG/foto3.jpeg" alt="Galeria" class="gallery-img placeholder">
+            <img src="IMG/foto4.jpeg" alt="Galeria" class="gallery-img placeholder">
         </div>
 
-        <h2 class="category-title" data-es="ENCHILADAS Y DORADITOS" data-en="ENCHILADAS & MORE">ENCHILADAS Y DORADITOS</h2>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Club Sandwich" data-en="Club Sandwich">Club Sandwich</h3><p class="item-desc" data-es="Con papas a la francesa" data-en="Served with french fries">Con papas a la francesa</p></div><div class="item-price">$140.00</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Enchiladas Clásicas" data-en="Classic Enchiladas">Enchiladas Clásicas</h3><p class="item-desc" data-es="Pollo en salsa verde o roja" data-en="Chicken in green or red sauce">Pollo en salsa verde o roja</p></div><div class="item-price">$95.00</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Las Suizas" data-en="Swiss Enchiladas">Las Suizas</h3><p class="item-desc" data-es="Pollo en salsa holandesa con queso gratinado" data-en="Chicken in creamy sauce with melted cheese">Pollo en salsa holandesa con queso gratinado</p></div><div class="item-price">$150.00</div></div>
+        <h2 class="category-title" data-es="SOPES" data-en="SOPES">SOPES</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Queso" data-en="Cheese">Queso</h3></div><div class="item-price">$55.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Champiñones" data-en="Mushrooms">Champiñones</h3></div><div class="item-price">$65.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Tinga de Pollo" data-en="Chicken Tinga">Tinga de Pollo</h3></div><div class="item-price">$65.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Chicharrón Prensado" data-en="Pork Crackling">Chicharrón Prensado</h3></div><div class="item-price">$65.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Chorizo" data-en="Chorizo">Chorizo</h3></div><div class="item-price">$65.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Barbacoa" data-en="Barbacoa">Barbacoa</h3></div><div class="item-price">$95.00</div></div>
 
-        <h2 class="category-title" data-es="ANTOJITOS MEXICANOS" data-en="MEXICAN CRAVINGS">ANTOJITOS MEXICANOS</h2>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Sopes (Variados)" data-en="Sopes (Various)">Sopes (Variados)</h3><p class="item-desc" data-es="Queso, Champiñones, Tinga, Chicharrón, Chorizo" data-en="Cheese, Mushrooms, Chicken Tinga, Pork crackling, Chorizo">Queso, Champiñones, Tinga, Chicharrón, Chorizo</p></div><div class="item-price">$55 - $95</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Huaraches" data-en="Huaraches">Huaraches</h3><p class="item-desc" data-es="Sencillos, Pollo, Cecina, Bistec o Arrachera" data-en="Plain, Chicken, Cecina, Steak or Skirt Steak">Sencillos, Pollo, Cecina, Bistec o Arrachera</p></div><div class="item-price">$80 - $140</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Quesadillas" data-en="Quesadillas">Quesadillas</h3><p class="item-desc" data-es="Guisos variados" data-en="Various fillings">Guisos variados</p></div><div class="item-price">$65 - $100</div></div>
+        <h2 class="category-title" data-es="HUARACHES" data-en="HUARACHES">HUARACHES</h2>
+        <p style="font-style: italic;" data-es="(Elaborados con masa recién hecha en una base de frijoles refritos, queso rallado y crema)" data-en="(Made with fresh dough, refried beans, grated cheese, and cream)">(Elaborados con masa recién hecha en una base de frijoles refritos, queso rallado y crema)</p>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Con Pollo" data-en="With Chicken">Con Pollo</h3></div><div class="item-price">$120.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Cecina Enchilada" data-en="Spicy Cecina">Cecina Enchilada</h3></div><div class="item-price">$120.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Bistec de Res" data-en="Beef Steak">Bistec de Res</h3></div><div class="item-price">$130.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="De Arrachera" data-en="Skirt Steak">De Arrachera</h3></div><div class="item-price">$140.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Opción Ligera (Nopal con Panela)" data-en="Light Option (Cactus with Panela)">Opción Ligera (Nopal con Panela)</h3></div><div class="item-price">$80.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="De Barbacoa de Borrego" data-en="Lamb Barbacoa">De Barbacoa de Borrego</h3><p class="item-desc" data-es="(Sábados y domingos)" data-en="(Saturdays and Sundays)">(Sábados y domingos)</p></div><div class="item-price">$180.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Extra de Queso Oaxaca" data-en="Extra Oaxaca Cheese">Extra de Queso Oaxaca</h3></div><div class="item-price">$40.00</div></div>
+
+        <h2 class="category-title" data-es="TLACOYOS" data-en="TLACOYOS">TLACOYOS</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Frijol (Orden de 6)" data-en="Bean (Order of 6)">Frijol (Orden de 6)</h3></div><div class="item-price">$85.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Papa (Orden de 6)" data-en="Potato (Order of 6)">Papa (Orden de 6)</h3></div><div class="item-price">$85.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Alberjón (Orden de 6)" data-en="Yellow Pea (Order of 6)">Alberjón (Orden de 6)</h3></div><div class="item-price">$100.00</div></div>
+
+        <h2 class="category-title" data-es="QUESADILLAS" data-en="QUESADILLAS">QUESADILLAS</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Queso" data-en="Cheese">Queso</h3></div><div class="item-price">$65.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Champiñones" data-en="Mushrooms">Champiñones</h3></div><div class="item-price">$75.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Tinga de Pollo" data-en="Chicken Tinga">Tinga de Pollo</h3></div><div class="item-price">$75.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Chicharrón Prensado" data-en="Pork Crackling">Chicharrón Prensado</h3></div><div class="item-price">$75.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Chorizo" data-en="Chorizo">Chorizo</h3></div><div class="item-price">$75.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Barbacoa" data-en="Barbacoa">Barbacoa</h3></div><div class="item-price">$100.00</div></div>
+
+        <h2 class="category-title" data-es="GORDITAS" data-en="GORDITAS">GORDITAS</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Queso" data-en="Cheese">Queso</h3></div><div class="item-price">$55.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Papa" data-en="Potato">Papa</h3></div><div class="item-price">$55.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Frijol" data-en="Bean">Frijol</h3></div><div class="item-price">$55.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Chicharrón Prensado" data-en="Pork Crackling">Chicharrón Prensado</h3></div><div class="item-price">$70.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Chorizo" data-en="Chorizo">Chorizo</h3></div><div class="item-price">$70.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Barbacoa" data-en="Barbacoa">Barbacoa</h3><p class="item-desc" data-es="(Solo fines de semana)" data-en="(Weekends only)">(Solo fines de semana)</p></div><div class="item-price">$95.00</div></div>
+
+        <h2 class="category-title" data-es="ANTOJITOS VARIOS Y PARA TAQUEAR" data-en="MEXICAN CRAVINGS">ANTOJITOS VARIOS Y PARA TAQUEAR</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Pambazos" data-en="Pambazos">Pambazos</h3><p class="item-desc" data-es="Relleno de papa con chorizo acompañado de lechuga, queso y crema, bañado en guajillo" data-en="Potato & chorizo filled bread dipped in guajillo sauce, with lettuce, cheese, and cream">Relleno de papa con chorizo acompañado de lechuga, queso y crema, bañado en guajillo</p></div><div class="item-price">$60.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Guajolotes" data-en="Guajolotes">Guajolotes</h3><p class="item-desc" data-es="Relleno de enchiladas verdes de pollo en pan y servido con queso Oaxaca" data-en="Bread stuffed with green chicken enchiladas and Oaxaca cheese">Relleno de enchiladas verdes de pollo en pan y servido con queso Oaxaca</p></div><div class="item-price">$70.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Morelianas" data-en="Morelianas">Morelianas</h3><p class="item-desc" data-es="Tostadas con cama de frijoles refritos con lechuga, queso y crema coronada con pollo o chorizo" data-en="Tostadas with beans, lettuce, cheese, cream, topped with chicken or chorizo">Tostadas con cama de frijoles refritos con lechuga, queso y crema coronada con pollo o chorizo</p></div><div class="item-price">$80.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Molotitos" data-en="Molotitos">Molotitos</h3><p class="item-desc" data-es="Hechos de masa frita y rellenos de: Chorizo y queso, Tinga, o Papas con chorizo" data-en="Fried dough rolls filled with Chorizo/Cheese, Chicken Tinga, or Potato/Chorizo">Hechos de masa frita y rellenos de: Chorizo y queso, Tinga, o Papas con chorizo</p></div><div class="item-price">$90.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Orden de Quesadillas Fritas" data-en="Order of Fried Quesadillas">Orden de Quesadillas Fritas</h3></div><div class="item-price">$110.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Choriqueso" data-en="Choriqueso">Choriqueso</h3><p class="item-desc" data-es="Queso fundido con trozos de chorizo para taquear" data-en="Melted cheese with chorizo chunks for tacos">Queso fundido con trozos de chorizo para taquear</p></div><div class="item-price">$110.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Alambre" data-en="Alambre">Alambre</h3><p class="item-desc" data-es="Preparado con queso, cebolla, pimiento, bistec, tocino (Aprox. 2 personas)" data-en="Cheese, onion, bell pepper, steak, bacon (Serves approx. 2)">Preparado con queso, cebolla, pimiento, bistec, tocino (Aprox. 2 personas)</p></div><div class="item-price">$210.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Tacos Campesinos" data-en="Tacos Campesinos">Tacos Campesinos</h3><p class="item-desc" data-es="Orden de 6 tacos de huevo con chile morita envueltos en hoja" data-en="6 egg and morita pepper tacos wrapped in a leaf">Orden de 6 tacos de huevo con chile morita envueltos en hoja</p></div><div class="item-price">$90.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Guacamole Especial" data-en="Special Guacamole">Guacamole Especial</h3><p class="item-desc" data-es="Acompañado de totopos y queso" data-en="Served with tortilla chips and cheese">Acompañado de totopos y queso</p></div><div class="item-price">$100.00</div></div>
     </div>
 
-    <!-- PESTAÑA 4: CORTES Y MARISCOS -->
-    <div id="tab-cortes" class="tab-content">
-        
-        <!-- GALERÍA DE IMÁGENES CORTES (2 FOTOS) -->
-        <div class="image-gallery">
-            <img src="IMG/foto8.jpeg" alt="Cortes 1" class="gallery-img placeholder">
-            <img src="IMG/foto9.jpeg" alt="Cortes 2" class="gallery-img placeholder">
-        </div>
-
-        <h2 class="category-title" data-es="ESPECIALIDADES EN CORTES" data-en="STEAK SPECIALTIES">ESPECIALIDADES EN CORTES</h2>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Rib Eye / New York" data-en="Rib Eye / New York">Rib Eye / New York</h3><p class="item-desc" data-es="Con guacamole, cebollitas y nopales" data-en="With guacamole, spring onions, and cactus">Con guacamole, cebollitas y nopales</p></div><div class="item-price">$295.00</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Tampiqueña" data-en="Tampiqueña Steak">Tampiqueña</h3><p class="item-desc" data-es="Con chile poblano, cebolla y tlacoyos" data-en="With poblano pepper, onion, and tlacoyos">Con chile poblano, cebolla y tlacoyos</p></div><div class="item-price">$240.00</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Molcajete Mar y Tierra" data-en="Surf & Turf Molcajete">Molcajete Mar y Tierra</h3><p class="item-desc" data-es="Arrachera, longaniza, camarón, panela y nopal" data-en="Skirt steak, sausage, shrimp, cheese, and cactus">Arrachera, longaniza, camarón, panela y nopal</p></div><div class="item-price">$600.00</div></div>
-
-        <h2 class="category-title" data-es="MARISCOS" data-en="SEAFOOD">MARISCOS</h2>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Mojarra al Gusto" data-en="Fried Tilapia">Mojarra al Gusto</h3><p class="item-desc" data-es="Guarnición ensalada y arroz" data-en="Served with salad and rice">Guarnición ensalada y arroz</p></div><div class="item-price">$210.00</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Camarones al Gusto" data-en="Shrimp to Taste">Camarones al Gusto</h3><p class="item-desc" data-es="A la diabla, al mojo, o empanizados" data-en="Spicy, garlic butter, or breaded">A la diabla, al mojo, o empanizados</p></div><div class="item-price">$230.00</div></div>
-        
-        <h2 class="category-title" data-es="BARBACOA (FINES DE SEMANA)" data-en="LAMB BARBACOA (WEEKENDS)">BARBACOA (FINES DE SEMANA)</h2>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Consomé / Tacos" data-en="Lamb Broth / Tacos">Consomé / Tacos</h3></div><div class="item-price">$45 - $50</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Kilo de Barbacoa" data-en="Kilo of Barbacoa">Kilo de Barbacoa</h3></div><div class="item-price">$700 - $750</div></div>
-    </div>
-
-    <!-- PESTAÑA 5: POSTRES Y BEBIDAS -->
-    <div id="tab-postres" class="tab-content">
-
-        <!-- GALERÍA DE IMÁGENES POSTRES/BEBIDAS (3 FOTOS) -->
-        <div class="image-gallery">
-            <img src="IMG/foto7.jpeg" alt="Bebidas 1" class="gallery-img placeholder">
-            <img src="IMG/postre.png" alt="Postres 1" class="gallery-img placeholder">
-            <img src="IMG/aguas.png" alt="Postres 2" class="gallery-img placeholder">
-        </div>
-
-        <h2 class="category-title" data-es="POSTRES" data-en="DESSERTS">POSTRES</h2>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Crepas con Helado" data-en="Crepes with Ice Cream">Crepas con Helado</h3></div><div class="item-price">$90.00</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Helado Tempura" data-en="Tempura Ice Cream">Helado Tempura</h3></div><div class="item-price">$80.00</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Flan Napolitano / Pays" data-en="Flan / Pies">Flan Napolitano / Pays</h3></div><div class="item-price">$60.00</div></div>
-
-        <h2 class="category-title" data-es="BEBIDAS" data-en="DRINKS">BEBIDAS</h2>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Café de Olla" data-en="Mexican Spiced Coffee">Café de Olla</h3></div><div class="item-price">$35.00</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Aguas Frescas" data-en="Fresh Fruit Waters">Aguas Frescas</h3></div><div class="item-price">$45 - $60</div></div>
-        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Naranjada / Limonada (Jarra)" data-en="Orangeade / Lemonade (Pitcher)">Naranjada / Limonada (Jarra)</h3></div><div class="item-price">$150.00</div></div>
-    </div>
-
+    <!-- PESTAÑA 4: TACOS (INTACTA COMO PEDISTE) -->
     <div id="tab-tacos" class="tab-content">
-        
 
         <h2 class="category-title" data-es="TACOS" data-en="TACOS">TACOS</h2>
         
@@ -320,11 +343,184 @@
         <div class="menu-item">
             <div class="item-details">
                 <h3 class="item-title" data-es="Chiles Toreados" data-en="Blistered Jalapeños (Chiles Toreados)">Chiles Toreados</h3>
-                <p class="item-desc" data-es="Porción de chiles toreados" data-en="Portion of blistered jalapeños with onions">Porción de chiles toreados</p>
+                <p class="item-desc" data-es="Porción de chiles toreados con cebolla" data-en="Portion of blistered jalapeños with onions">Porción de chiles toreados con cebolla</p>
             </div>
             <div class="item-price">$60.00</div>
         </div>
+    </div>
+
+    <!-- PESTAÑA 5: COMIDAS (NUEVA PESTAÑA PARA AGRUPAR) -->
+    <div id="tab-comidas" class="tab-content">
+        <div class="image-gallery">
+            <img src="IMG/foto10.jpeg" alt="Galeria" class="gallery-img placeholder">
+            <img src="IMG/foto6.jpeg" alt="Galeria" class="gallery-img placeholder">
+        </div>
+
+        <h2 class="category-title" data-es="DORADITOS" data-en="FRIED & SANDWICHES">DORADITOS</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Club Sandwich" data-en="Club Sandwich">Club Sandwich</h3><p class="item-desc" data-es="4 panes tostados con jamón, tocino, pechuga, manchego, mayonesa y jitomate con papas a la francesa" data-en="4 toasted breads with ham, bacon, chicken, cheese, mayo, tomatoes, and fries">4 panes tostados con jamón, tocino, pechuga, manchego, mayonesa y jitomate con papas a la francesa</p></div><div class="item-price">$140.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Molletes Sencillos" data-en="Plain Molletes">Molletes Sencillos</h3><p class="item-desc" data-es="Con frijoles refritos y queso manchego gratinado" data-en="With refried beans and melted manchego cheese">Con frijoles refritos y queso manchego gratinado</p></div><div class="item-price">$80.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Molletes Especiales" data-en="Special Molletes">Molletes Especiales</h3><p class="item-desc" data-es="Acompañados de chorizo ó tocino" data-en="With chorizo or bacon">Acompañados de chorizo ó tocino</p></div><div class="item-price">$95.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Sincronizadas" data-en="Sincronizadas">Sincronizadas</h3><p class="item-desc" data-es="Dobladitas con tortilla de harina, jamón y queso Oaxaca" data-en="Flour tortillas with ham and Oaxaca cheese">Dobladitas con tortilla de harina, jamón y queso Oaxaca</p></div><div class="item-price">$80.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Flautas de Pollo" data-en="Chicken Flautas">Flautas de Pollo</h3><p class="item-desc" data-es="Tacos dorados de pollo bañados en crema con lechuga y queso verdura al gusto" data-en="Crispy chicken tacos with cream, lettuce, cheese, and veggies to taste">Tacos dorados de pollo bañados en crema con lechuga y queso verdura al gusto</p></div><div class="item-price">$135.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Sandwich Sencillo" data-en="Simple Sandwich">Sandwich Sencillo</h3><p class="item-desc" data-es="Jamón o pollo deshebrado, queso, mayonesa, jitomate, lechuga y aguacate" data-en="Ham or shredded chicken, cheese, mayo, tomato, lettuce, and avocado">Jamón o pollo deshebrado, queso, mayonesa, jitomate, lechuga y aguacate</p></div><div class="item-price">$60.00</div></div>
+
+        <h2 class="category-title" data-es="ENCHILADAS" data-en="ENCHILADAS">ENCHILADAS</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Clásicas" data-en="Classic">Clásicas</h3><p class="item-desc" data-es="Dobladitas de pollo en salsa verde o roja, servidas con crema y queso" data-en="Chicken in green or red sauce, with cream and cheese">Dobladitas de pollo en salsa verde o roja, servidas con crema y queso</p></div><div class="item-price">$95.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Campestres" data-en="Campestres">Campestres</h3><p class="item-desc" data-es="Dobladitas en salsa verde acompañadas de huevo estrellado" data-en="Green sauce enchiladas with a fried egg">Dobladitas en salsa verde acompañadas de huevo estrellado</p></div><div class="item-price">$110.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Enmoladas" data-en="Enmoladas">Enmoladas</h3><p class="item-desc" data-es="Dobladitas de pollo con mole de la casa, con crema y queso" data-en="Chicken enchiladas with house mole, cream, and cheese">Dobladitas de pollo con mole de la casa, con crema y queso</p></div><div class="item-price">$130.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Las Suizas" data-en="Swiss Enchiladas">Las Suizas</h3><p class="item-desc" data-es="Recomendación de la casa, dobladitas de pollo preparadas en salsa holandesa con manchego gratinado" data-en="House recommendation, chicken in hollandaise sauce with melted cheese">Recomendación de la casa, dobladitas de pollo preparadas en salsa holandesa con manchego gratinado</p></div><div class="item-price">$150.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Entomatadas" data-en="Entomatadas">Entomatadas</h3><p class="item-desc" data-es="Dobladitas rellenas de pollo bañadas con pure de jitomate" data-en="Chicken filled, drenched in tomato purée">Dobladitas rellenas de pollo bañadas con pure de jitomate</p></div><div class="item-price">$95.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Enfrijoladas" data-en="Enfrijoladas">Enfrijoladas</h3><p class="item-desc" data-es="Dobladitas de pollo con los frijoles negros de la casa" data-en="Chicken filled, covered in house black beans">Dobladitas de pollo con los frijoles negros de la casa</p></div><div class="item-price">$105.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Enfrijoladas de la Casa" data-en="House Enfrijoladas">Enfrijoladas de la Casa</h3><p class="item-desc" data-es="Dobladitas de pollo con los frijoles negros de la casa, salsa roja acompañadas de lechuga con crema y queso" data-en="Chicken filled, covered in house black beans, red sauce, with lettuce, cream, and cheese">Dobladitas de pollo con los frijoles negros de la casa, salsa roja acompañadas de lechuga con crema y queso</p></div><div class="item-price">$115.00</div></div>
+
+        <h2 class="category-title" data-es="TORTAS" data-en="TORTAS (SANDWICHES)">TORTAS</h2>
+        <h3 style="color: var(--secondary); margin-top: 15px;" data-es="SENCILLAS:" data-en="SIMPLE:">SENCILLAS:</h3>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Jamón" data-en="Ham">Jamón</h3></div><div class="item-price">$60.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Salchicha" data-en="Sausage">Salchicha</h3></div><div class="item-price">$60.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Chorizo" data-en="Chorizo">Chorizo</h3></div><div class="item-price">$60.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Huevo" data-en="Egg">Huevo</h3></div><div class="item-price">$60.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Queso" data-en="Cheese">Queso</h3></div><div class="item-price">$60.00</div></div>
         
+        <h3 style="color: var(--secondary); margin-top: 25px;" data-es="ESPECIALES:" data-en="SPECIAL:">ESPECIALES:</h3>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Arrachera, Jamón, Manchego y Huevo" data-en="Skirt Steak, Ham, Manchego, and Egg">Arrachera, Jamón, Manchego y Huevo</h3></div><div class="item-price">$100.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Milanesa de Res" data-en="Breaded Beef">Milanesa de Res</h3></div><div class="item-price">$85.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Pechuga Empanizada con Queso" data-en="Breaded Chicken with Cheese">Pechuga Empanizada con Queso</h3></div><div class="item-price">$80.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Pechuga de Pollo" data-en="Chicken Breast">Pechuga de Pollo</h3></div><div class="item-price">$75.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Hawaiana" data-en="Hawaiian">Hawaiana</h3></div><div class="item-price">$85.00</div></div>
+
+        <h2 class="category-title" data-es="PAQUETES" data-en="COMBOS">PAQUETES</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Torta sencilla mas jugo, licuado o café" data-en="Simple Torta + juice, smoothie or coffee">Torta sencilla mas jugo, licuado o café</h3><p class="item-desc" data-es="Opciones: Jamón, Salchicha, Chorizo con queso o huevo, Salchicha, Pollo deshebrado, Queso" data-en="Options: Ham, Sausage, Chorizo with cheese or egg, Sausage, Shredded chicken, Cheese">Opciones: Jamón, Salchicha, Chorizo con queso o huevo, Salchicha, Pollo deshebrado, Queso</p></div><div class="item-price">-</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Paquete Torta Mas..." data-en="Torta Plus Combo...">Paquete Torta Mas...</h3></div><div class="item-price">$110.00</div></div>
+
+        <h2 class="category-title" data-es="MENÚ EJECUTIVO" data-en="EXECUTIVE MENU">MENÚ EJECUTIVO</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Entrada a elegir (1)" data-en="Choice of Starter (1)">Entrada a elegir (1)</h3><p class="item-desc" data-es="Sopa o Crema, Consomé de Pollo" data-en="Soup or Cream, Chicken Broth">Sopa o Crema, Consomé de Pollo</p></div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Guarnición a elegir" data-en="Choice of Side">Guarnición a elegir</h3><p class="item-desc" data-es="Frijoles de la olla, Ensalada mixta" data-en="Pot beans, Mixed salad">Frijoles de la olla, Ensalada mixta</p></div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Plato Fuerte a elegir" data-en="Choice of Main Dish">Plato Fuerte a elegir</h3><p class="item-desc" data-es="Guisado del día, Opción vegetariana" data-en="Stew of the day, Vegetarian option">Guisado del día, Opción vegetariana</p></div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Opciones de Plato Fuerte:" data-en="Main Dish Options:">Opciones de Plato Fuerte:</h3><p class="item-desc" data-es="Pechuga empanizada o asada, Tacos dorados de pollo, Enchiladas de pollo, Pechuga a la Cordon Bleu, Milanesa asada o empanizada, Filete de pescado al gusto (empapelado, al mojo, a la diabla, empanizado)" data-en="Breaded/grilled chicken breast, Fried chicken tacos, Chicken enchiladas, Cordon Bleu chicken, Breaded/grilled milanesa, Fish fillet to taste (foil wrapped, garlic, deviled, breaded)">Pechuga empanizada o asada, Tacos dorados de pollo, Enchiladas de pollo, Pechuga a la Cordon Bleu, Milanesa asada o empanizada, Filete de pescado al gusto (empapelado, al mojo, a la diabla, empanizado)</p></div></div>
+        <p style="font-weight: bold; margin-top: 15px;" data-es="Platillos específicos listados en la sección:" data-en="Specific dishes listed in this section:">Platillos específicos listados en la sección:</p>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Pollo con mole y ajonjolí" data-en="Chicken with mole and sesame">Pollo con mole y ajonjolí</h3></div><div class="item-price">$150.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Arrachera con papas a la francesa" data-en="Skirt steak with fries">Arrachera con papas a la francesa</h3></div><div class="item-price">$160.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Cecina con cebollitas y nopal" data-en="Cecina with spring onions and cactus">Cecina con cebollitas y nopal</h3><p class="item-desc" data-es="(Nota: Incluye tortillas hechas a mano, orden de 4)" data-en="(Note: Includes handmade tortillas, order of 4)">(Nota: Incluye tortillas hechas a mano, orden de 4)</p></div><div class="item-price">$160.00</div></div>
+
+        <h2 class="category-title" data-es="CALDOS Y SOPAS DE LA CASA" data-en="SOUPS & BROTHS">CALDOS Y SOPAS DE LA CASA</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Sopa Azteca" data-en="Aztec Soup">Sopa Azteca</h3><p class="item-desc" data-es="Tiritas de tortilla en caldillo de guajillo, con cuadritos de manchego, aguacate y crema con chile morita dorado" data-en="Tortilla strips in guajillo broth, with manchego cheese cubes, avocado, and cream with toasted morita pepper">Tiritas de tortilla en caldillo de guajillo, con cuadritos de manchego, aguacate y crema con chile morita dorado</p></div><div class="item-price">$65.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Consomé de Pollo" data-en="Chicken Consommé">Consomé de Pollo</h3><p class="item-desc" data-es="En tazón de 220 ml acompañado de pollo desmenuzado, arroz y verduras" data-en="220 ml bowl with shredded chicken, rice, and vegetables">En tazón de 220 ml acompañado de pollo desmenuzado, arroz y verduras</p></div><div class="item-price">$45.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Caldo de la Casa" data-en="House Soup">Caldo de la Casa</h3><p class="item-desc" data-es="Con pollo desmenuzado, arroz, cubos de queso, huevo cocido y aguacate 400 ml" data-en="With shredded chicken, rice, cheese cubes, boiled egg, and avocado 400 ml">Con pollo desmenuzado, arroz, cubos de queso, huevo cocido y aguacate 400 ml</p></div><div class="item-price">$115.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Frijoles Charros" data-en="Charro Beans">Frijoles Charros</h3></div><div class="item-price">$60.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Orden de Arroz con huevo" data-en="Order of Rice with Egg">Orden de Arroz con huevo</h3></div><div class="item-price">$35.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Orden de Espagueti" data-en="Order of Spaghetti">Orden de Espagueti</h3></div><div class="item-price">$30.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Sopa o Arroz (Opción del día)" data-en="Soup or Rice (Dish of the day)">Sopa o Arroz (Opción del día)</h3></div><div class="item-price">$30.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Menudo (Sábados y Domingos)" data-en="Menudo (Weekends only)">Menudo (Sábados y Domingos)</h3></div><div class="item-price">$110.00</div></div>
+
+        <h2 class="category-title" data-es="ENSALADAS" data-en="SALADS">ENSALADAS</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="De la Casa" data-en="House Salad">De la Casa</h3><p class="item-desc" data-es="Preparada con lechuga, jitomate, huevo cocido, queso panela, pechuga asada, aderezo italiano y un toque de balsámico" data-en="Lettuce, tomato, boiled egg, panela cheese, grilled chicken breast, Italian dressing, touch of balsamic">Preparada con lechuga, jitomate, huevo cocido, queso panela, pechuga asada, aderezo italiano y un toque de balsámico</p></div><div class="item-price">$115.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="De Mango" data-en="Mango Salad">De Mango</h3><p class="item-desc" data-es="Lechuga, manzana, zanahoria, queso panela, semillas garapiñadas, pechuga y aderezo de mango" data-en="Lettuce, apple, carrot, panela cheese, candied seeds, chicken breast, mango dressing">Lechuga, manzana, zanahoria, queso panela, semillas garapiñadas, pechuga y aderezo de mango</p></div><div class="item-price">$110.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Ensalada de Nopales" data-en="Cactus Salad">Ensalada de Nopales</h3></div><div class="item-price">$60.00</div></div>
+
+        <h2 class="category-title" data-es="INFANTIL" data-en="KIDS MENU">INFANTIL</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Nuggets de Pollo" data-en="Chicken Nuggets">Nuggets de Pollo</h3><p class="item-desc" data-es="Los clásicos de siempre, servidos con guarnición de papas a la francesa" data-en="The classics, served with french fries">Los clásicos de siempre, servidos con guarnición de papas a la francesa</p></div><div class="item-price">$80.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Mini Hot Cakes" data-en="Mini Pancakes">Mini Hot Cakes</h3><p class="item-desc" data-es="3 mini cakes con fruta, un desayuno ideal para los pequeños" data-en="3 mini cakes with fruit, ideal breakfast for kids">3 mini cakes con fruta, un desayuno ideal para los pequeños</p></div><div class="item-price">$60.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Pollo Frito" data-en="Fried Chicken">Pollo Frito</h3><p class="item-desc" data-es="2 piezas de pollo empanizado, acompañados de puré de papa o papas a la francesa" data-en="2 pieces of breaded chicken, with mashed potatoes or fries">2 piezas de pollo empanizado, acompañados de puré de papa o papas a la francesa</p></div><div class="item-price">$85.00</div></div>
+
+        <h2 class="category-title" data-es="EXTRAS EN PLATILLOS" data-en="EXTRAS">EXTRAS EN PLATILLOS</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Pasta o Arroz" data-en="Pasta or Rice">Pasta o Arroz</h3></div><div class="item-price">$30.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Papas a la francesa" data-en="French Fries">Papas a la francesa</h3></div><div class="item-price">$35.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Verduras al vapor" data-en="Steamed Vegetables">Verduras al vapor</h3></div><div class="item-price">$40.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Cebollitas asadas" data-en="Grilled Spring Onions">Cebollitas asadas</h3></div><div class="item-price">$35.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Nopal asado" data-en="Grilled Cactus">Nopal asado</h3></div><div class="item-price">$15.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Crema extra" data-en="Extra Cream">Crema extra</h3></div><div class="item-price">$10.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Aguacate extra" data-en="Extra Avocado">Aguacate extra</h3></div><div class="item-price">$10.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Orden de tortillas" data-en="Order of Tortillas">Orden de tortillas</h3></div><div class="item-price">$15.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Huevo estrellado" data-en="Fried Egg">Huevo estrellado</h3></div><div class="item-price">$15.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Orden de tocino" data-en="Order of Bacon">Orden de tocino</h3></div><div class="item-price">$40.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Orden de choriqueso" data-en="Order of Chorizo & Cheese">Orden de choriqueso</h3></div><div class="item-price">$70.00</div></div>
+    </div>
+
+    <!-- PESTAÑA 6: CORTES Y MARISCOS -->
+    <div id="tab-cortes" class="tab-content">
+        <div class="image-gallery">
+            <img src="IMG/foto8.jpeg" alt="Galeria" class="gallery-img placeholder">
+            <img src="IMG/foto9.jpeg" alt="Galeria" class="gallery-img placeholder">
+        </div>
+
+        <h2 class="category-title" data-es="ESPECIALIDADES EN CORTES" data-en="STEAK SPECIALTIES">ESPECIALIDADES EN CORTES</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Rib Eye" data-en="Rib Eye">Rib Eye</h3><p class="item-desc" data-es="Acompañado de guacamole, cebollitas de cambray y nopales" data-en="Accompanied by guacamole, spring onions, and cactus">Acompañado de guacamole, cebollitas de cambray y nopales</p></div><div class="item-price">$295.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="T-Bone" data-en="T-Bone">T-Bone</h3><p class="item-desc" data-es="Servido con pico de gallo con guarnición de cebollitas de cambray y nopales" data-en="Served with pico de gallo, spring onions, and cactus">Servido con pico de gallo con guarnición de cebollitas de cambray y nopales</p></div><div class="item-price">$290.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="New York" data-en="New York">New York</h3><p class="item-desc" data-es="Acompañado de guacamole, cebollitas de cambray y nopales" data-en="Accompanied by guacamole, spring onions, and cactus">Acompañado de guacamole, cebollitas de cambray y nopales</p></div><div class="item-price">$295.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Costilla Garibaldi" data-en="Garibaldi Ribs">Costilla Garibaldi</h3><p class="item-desc" data-es="Acompañado de frijoles charros, nopales y cebollitas cambray" data-en="Accompanied by charro beans, cactus, and spring onions">Acompañado de frijoles charros, nopales y cebollitas cambray</p></div><div class="item-price">$200.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Tampiqueña" data-en="Tampiqueña">Tampiqueña</h3><p class="item-desc" data-es="Servida con chile poblano y cebolla, con acompañamiento de tlacoyos" data-en="Served with poblano pepper, onion, and tlacoyos">Servida con chile poblano y cebolla, con acompañamiento de tlacoyos</p></div><div class="item-price">$240.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Cecina de la Casa" data-en="House Cecina">Cecina de la Casa</h3><p class="item-desc" data-es="Acompañado de frijoles charros y sopecitos de chorizo" data-en="Accompanied by charro beans and chorizo sopes">Acompañado de frijoles charros y sopecitos de chorizo</p></div><div class="item-price">-</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Arrachera (250 gramos)" data-en="Skirt Steak (250g)">Arrachera (250 gramos)</h3><p class="item-desc" data-es="Acompañado de guacamole, pico de gallo, nopal y cebollitas cambray" data-en="Accompanied by guacamole, pico de gallo, cactus, and spring onions">Acompañado de guacamole, pico de gallo, nopal y cebollitas cambray</p></div><div class="item-price">$270.00</div></div>
+
+        <h2 class="category-title" data-es="PARA COMPARTIR" data-en="TO SHARE">PARA COMPARTIR</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Molcajete Camaradas" data-en="Camaradas Molcajete">Molcajete Camaradas</h3><p class="item-desc" data-es="Arrachera, nopal, queso panela, longaniza, cebolla y pechuga, acompañado de guacamole (3 personas aprox.)" data-en="Skirt steak, cactus, panela cheese, sausage, onion, chicken, with guacamole (Serves approx. 3)">Arrachera, nopal, queso panela, longaniza, cebolla y pechuga, acompañado de guacamole (3 personas aprox.)</p></div><div class="item-price">$480.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Molcajete Mar y Tierra" data-en="Surf & Turf Molcajete">Molcajete Mar y Tierra</h3><p class="item-desc" data-es="Arrachera, nopal, queso panela, longaniza, cebolla, pechuga, camarón" data-en="Skirt steak, cactus, panela cheese, sausage, onion, chicken breast, shrimp">Arrachera, nopal, queso panela, longaniza, cebolla, pechuga, camarón</p></div><div class="item-price">$600.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Plato Ranchero" data-en="Ranchero Platter">Plato Ranchero</h3><p class="item-desc" data-es="Platillo de centro con sopes, chorizo, panela asado y ensalada de nopales" data-en="Center platter with sopes, chorizo, grilled panela, and cactus salad">Platillo de centro con sopes, chorizo, panela asado y ensalada de nopales</p></div><div class="item-price">$280.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Papas a la Francesa" data-en="French Fries">Papas a la Francesa</h3><p class="item-desc" data-es="Orden acompañada de catsup" data-en="Order accompanied by ketchup">Orden acompañada de catsup</p></div><div class="item-price">$60.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Orden de Queso Panela" data-en="Order of Panela Cheese">Orden de Queso Panela</h3><p class="item-desc" data-es="Acompañada de rebanadas de aguacate" data-en="Accompanied by avocado slices">Acompañada de rebanadas de aguacate</p></div><div class="item-price">$140.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Orden de Aguacate" data-en="Order of Avocado">Orden de Aguacate</h3></div><div class="item-price">$50.00</div></div>
+
+        <h2 class="category-title" data-es="MARISCOS" data-en="SEAFOOD">MARISCOS</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Mojarra al Gusto" data-en="Fried Tilapia to Taste">Mojarra al Gusto</h3><p class="item-desc" data-es="Guarnición ensalada y arroz" data-en="Side of salad and rice">Guarnición ensalada y arroz</p></div><div class="item-price">$210.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Camarones al Gusto" data-en="Shrimp to Taste">Camarones al Gusto</h3><p class="item-desc" data-es="Guarnición ensalada y arroz (A la diabla, al mojo, empanizado)" data-en="Side of salad and rice (Deviled, garlic, breaded)">Guarnición ensalada y arroz (A la diabla, al mojo, empanizado)</p></div><div class="item-price">$230.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Cóctel de Camarón" data-en="Shrimp Cocktail">Cóctel de Camarón</h3></div><div class="item-price">$150.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Cóctel de Pulpo" data-en="Octopus Cocktail">Cóctel de Pulpo</h3></div><div class="item-price">$190.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Cóctel Combinado (Pulpo y Camarón)" data-en="Mixed Cocktail (Octopus & Shrimp)">Cóctel Combinado (Pulpo y Camarón)</h3></div><div class="item-price">$170.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Ceviche de Pescado" data-en="Fish Ceviche">Ceviche de Pescado</h3></div><div class="item-price">$120.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Caldo de Camarón" data-en="Shrimp Broth">Caldo de Camarón</h3></div><div class="item-price">$180.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Filete de Pescado al Gusto" data-en="Fish Fillet to Taste">Filete de Pescado al Gusto</h3><p class="item-desc" data-es="Guarnición de papas y ensalada (A la diabla, al mojo, empapelado, empanizado o asado)" data-en="Side of fries and salad (Deviled, garlic, foil-wrapped, breaded, or grilled)">Guarnición de papas y ensalada (A la diabla, al mojo, empapelado, empanizado o asado)</p></div><div class="item-price">$150.00</div></div>
+
+        <h2 class="category-title" data-es="BARBACOA DE BORREGO" data-en="LAMB BARBACOA">BARBACOA DE BORREGO</h2>
+        <p style="font-style: italic;" data-es="(Sábados y Domingos) Estilo Hidalgo, cocinada lentamente, logrando una textura tierna y jugosa que se deshace en la boca ¡Tienes que probarla!" data-en="(Weekends) Hidalgo style, slow-cooked for a tender, juicy, melt-in-your-mouth texture. You have to try it!">(Sábados y Domingos) Estilo Hidalgo, cocinada lentamente, logrando una textura tierna y jugosa que se deshace en la boca ¡Tienes que probarla!</p>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Consomé" data-en="Lamb Broth">Consomé</h3></div><div class="item-price">$50.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Taco de Surtida" data-en="Mixed Lamb Taco">Taco de Surtida</h3></div><div class="item-price">$45.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Taco de Macisa" data-en="Lean Lamb Taco">Taco de Macisa</h3></div><div class="item-price">$50.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Taco de Montalayo" data-en="Montalayo Taco">Taco de Montalayo</h3></div><div class="item-price">$45.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Flautas de Barbacoa (Orden de 3)" data-en="Barbacoa Flautas (Order of 3)">Flautas de Barbacoa (Orden de 3)</h3></div><div class="item-price">$150.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Barbacoa por Kilo Surtida" data-en="Kilo Mixed Barbacoa">Barbacoa por Kilo Surtida</h3></div><div class="item-price">$700.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Barbacoa por Kilo Macisa" data-en="Kilo Lean Barbacoa">Barbacoa por Kilo Macisa</h3></div><div class="item-price">$750.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Montalayo por Kilo" data-en="Kilo Montalayo">Montalayo por Kilo</h3></div><div class="item-price">$650.00</div></div>
+
+        <h2 class="category-title" data-es="PLATILLO DE TEMPORADA" data-en="SEASONAL DISH">PLATILLO DE TEMPORADA</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Chiles en Nogada" data-en="Chiles en Nogada">Chiles en Nogada</h3></div><div class="item-price">$280.00</div></div>
+    </div>
+
+    <!-- PESTAÑA 7: POSTRES Y BEBIDAS -->
+    <div id="tab-postres" class="tab-content">
+        <div class="image-gallery">
+            <img src="IMG/foto7.jpeg" alt="Galeria" class="gallery-img placeholder">
+            <img src="IMG/postre.png" alt="Galeria" class="gallery-img placeholder">
+        </div>
+
+        <h2 class="category-title" data-es="BEBIDAS CALIENTES" data-en="HOT DRINKS">BEBIDAS CALIENTES</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Café de Olla" data-en="Mexican Spiced Coffee">Café de Olla</h3></div><div class="item-price">$35.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Chocolate" data-en="Hot Chocolate">Chocolate</h3></div><div class="item-price">$45.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Capuccino" data-en="Cappuccino">Capuccino</h3></div><div class="item-price">$50.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Taza de Té" data-en="Cup of Tea">Taza de Té</h3></div><div class="item-price">$35.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Atole de Avena" data-en="Oatmeal Atole">Atole de Avena</h3></div><div class="item-price">$40.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Café Americano" data-en="Americano Coffee">Café Americano</h3></div><div class="item-price">$35.00</div></div>
+
+        <h2 class="category-title" data-es="BEBIDAS FRESCAS" data-en="COLD DRINKS">BEBIDAS FRESCAS</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Refresco" data-en="Soda">Refresco</h3></div><div class="item-price">$35.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Agua Fresca de Frutas (Bola)" data-en="Fresh Fruit Water (Bowl)">Agua Fresca de Frutas (Bola)</h3><p class="item-desc" data-es="Pepino con limón, fresa, melón o papaya" data-en="Cucumber with lime, strawberry, melon, or papaya">Pepino con limón, fresa, melón o papaya</p></div><div class="item-price">$45.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Agua de Leche (Bola)" data-en="Milk Base Water (Bowl)">Agua de Leche (Bola)</h3><p class="item-desc" data-es="Fresa, melón, guayaba o papaya" data-en="Strawberry, melon, guava, or papaya">Fresa, melón, guayaba o papaya</p></div><div class="item-price">$60.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Rusa" data-en="Rusa">Rusa</h3><p class="item-desc" data-es="Agua mineral con limón y sal, escarchado de sal" data-en="Mineral water with lime, salt, and salted rim">Agua mineral con limón y sal, escarchado de sal</p></div><div class="item-price">$45.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Sangría" data-en="Sangría">Sangría</h3><p class="item-desc" data-es="Refresco de uva con limón sal, escarchado" data-en="Grape soda with lime, salt, salted rim">Refresco de uva con limón sal, escarchado</p></div><div class="item-price">$50.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Jarra de Naranjada" data-en="Pitcher of Orangeade">Jarra de Naranjada</h3><p class="item-desc" data-es="Preparada con agua mineral" data-en="Prepared with mineral water">Preparada con agua mineral</p></div><div class="item-price">$150.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Jarra de Limonada" data-en="Pitcher of Lemonade">Jarra de Limonada</h3><p class="item-desc" data-es="Preparada con agua mineral" data-en="Prepared with mineral water">Preparada con agua mineral</p></div><div class="item-price">$150.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Jarra de Agua de Sabor" data-en="Pitcher of Flavored Water">Jarra de Agua de Sabor</h3></div><div class="item-price">$120.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Clamato con Agua Mineral" data-en="Clamato with Mineral Water">Clamato con Agua Mineral</h3></div><div class="item-price">$65.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Limonada Mineral" data-en="Mineral Lemonade">Limonada Mineral</h3></div><div class="item-price">$65.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Naranjada Mineral" data-en="Mineral Orangeade">Naranjada Mineral</h3></div><div class="item-price">$45.00</div></div>
+
+        <h2 class="category-title" data-es="POSTRES" data-en="DESSERTS">POSTRES</h2>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Crepas con Helado (2)" data-en="Crepes with Ice Cream (2)">Crepas con Helado (2)</h3></div><div class="item-price">$90.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Helado Tempura" data-en="Tempura Ice Cream">Helado Tempura</h3><p class="item-desc" data-es="2 piezas de helado frito con garapiñado de nuez, en una cama de chocolate" data-en="2 fried ice cream balls with candied nuts on a bed of chocolate">2 piezas de helado frito con garapiñado de nuez, en una cama de chocolate</p></div><div class="item-price">$80.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Plátanos Fritos" data-en="Fried Plantains">Plátanos Fritos</h3><p class="item-desc" data-es="Servidos con leche condesada o chocolate" data-en="Served with condensed milk or chocolate">Servidos con leche condesada o chocolate</p></div><div class="item-price">$60.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Flan Napolitano" data-en="Napolitano Flan">Flan Napolitano</h3><p class="item-desc" data-es="Un favorito de la casa, coronado con cereza y leche condensada" data-en="House favorite, topped with cherry and condensed milk">Un favorito de la casa, coronado con cereza y leche condensada</p></div><div class="item-price">$60.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Pay de Limón" data-en="Lemon Pie">Pay de Limón</h3><p class="item-desc" data-es="Base galleta molida y cremoso de limón" data-en="Crumbled cookie base and creamy lemon">Base galleta molida y cremoso de limón</p></div><div class="item-price">$60.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Pay Tortuga" data-en="Turtle Pie">Pay Tortuga</h3><p class="item-desc" data-es="Base de queso, con cajeta y chocolate" data-en="Cheese base, with caramel and chocolate">Base de queso, con cajeta y chocolate</p></div><div class="item-price">$60.00</div></div>
+        <div class="menu-item"><div class="item-details"><h3 class="item-title" data-es="Pay de Queso y Zarzamora" data-en="Cheesecake with Blackberry">Pay de Queso y Zarzamora</h3><p class="item-desc" data-es="El clásico con base de queso crema" data-en="The classic with a cream cheese base">El clásico con base de queso crema</p></div><div class="item-price">$60.00</div></div>
     </div>
 
     <footer class="footer">
